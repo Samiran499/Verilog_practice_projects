@@ -3,6 +3,15 @@
 **/incremental_db/
 **/output_files/
 **/simulation/modelsim/
+**/simulation/
+**/simulation/*
+**/simulation/**/*.vcd
+**/simulation/**/*.wlf
+**/simulation/**/*.log
+**/simulation/**/*.vvp
+**/simulation/**/*.out
+**/simulation/**/*.fst
+**/simulation/**/*.ghw
 *.rpt
 *.qmsg
 *.summary
