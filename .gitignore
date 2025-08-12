@@ -1,0 +1,32 @@
+# Ignore Quartus database and output files
+**/db/
+**/incremental_db/
+**/output_files/
+**/simulation/modelsim/
+*.rpt
+*.qmsg
+*.summary
+*.done
+*.logdb
+*.hdb
+*.cdb
+*.sci
+*.txt
+*.xml
+*.nvd
+*.kpt
+*.reg_db.cdb
+*.wlf
+*.bak
+*.ini
+*.do
+*.transcript
+*.qdb
+*.qpg
+*.qtl
+*.vmake
+# Ignore backup files
+*.bak
+# Ignore generated files
+*.map.*
+*.flow.*
